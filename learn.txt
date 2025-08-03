@@ -1,0 +1,42 @@
+1. Mongoose schemas support a timestamps option. If you set timestamps: true, Mongoose will add two properties of type Date to your schema:
+
+createdAt: a date representing when this document was created
+updatedAt: a date representing when this document was last updated
+
+
+ALTERNATE PROPERTY NAMES:
+const userSchema = new Schema({ name: String }, {
+  timestamps: {
+    createdAt: 'created_at', // Use `created_at` to store the created date
+    updatedAt: 'updated_at' // and `updated_at` to store the last updated date
+  }
+});
+
+
+2. npm package
+   bcrypt, validator
+
+3. event.preventDefault(); is used in JavaScript to stop the default behavior of an event from happening.
+  The default behavior is → The page reloads and sends form data.
+🔹 In React or modern apps, we don’t want page reload, we handle submission with JavaScript (API call).   
+
+Without preventDefault()
+✅ Browser reloads the page (traditional HTML form submission).
+
+🔹 With preventDefault()
+✅ Prevents reload → Allows React/JS to send API request manually.
+
+4.  !response.ok is used when handling API calls with fetch() in JavaScript.
+
+✅ What is response.ok?
+response.ok is a boolean property of the Response object.
+
+It is true if the HTTP status code is in the range 200–299 (success).
+
+Otherwise, it is false.
+
+5.  throw → Stops execution and sends the error to be handled by try...catch.
+      Why Use throw new Error()?
+✔ Stops code execution when something is wrong
+✔ Passes error to catch block
+✔ Makes debugging easier with error messages
